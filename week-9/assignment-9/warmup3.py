@@ -10,6 +10,6 @@ headers = {"Authorization": f"Bearer {API_KEY}"}
 
 response = requests.get(url,params=params,headers=headers)
 countries= response.json()
-print(countries)
-# for item in countries['data']['objects'][:10]:
-#     print(item['names']['common'])
+
+for item in countries['data']['objects'][:10]:
+    print(item['names']['common'])
